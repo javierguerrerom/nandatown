@@ -1,5 +1,5 @@
 name: auction-early-late-bidder
-Validator: auction
+validator: auction
 description: Sealed-bid auction with signed bids, a late bid rejected after close, exactly one payment by the winner, and losers never charged.
 seed: 42
 agents:

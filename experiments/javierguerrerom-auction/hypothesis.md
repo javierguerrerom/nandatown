@@ -25,3 +25,8 @@ Reasoning:
 - The highest on-time bid wins, and bidder-late has the highest
   valuation (950 vs 900 and 700).
 
+## Further check (written before running)
+Setting changed (from original auction): bidder-x bid_delay: 1.0 -> 4.0
+Explanation being tested: the bidding check counts exactly 2 on-time bids
+plus a rejection, rather than testing the auction rule.
+Prediction: Bidder-y wins at 900 cents because bidder-x and bidder-late's bids both come late and are therefore both rejected. All checks pass except for 'bidder' which fails because it is expecting only one bid to be rejected, not two. 
